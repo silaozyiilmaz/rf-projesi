@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Windows
+desktop.ini
+
+# Büyük veri dosyaları (GitHub 100 MB sınırı) - uretici scriptleriyle yeniden üretilebilir
+sentetikveri/veri_*/iq.npy
+sentetikveri/veri_*/meta.jsonl
+
+# RTL-SDR ses/IQ kayıtları (~85 MB her biri)
+*.wav

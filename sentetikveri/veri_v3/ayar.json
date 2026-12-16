@@ -1,0 +1,122 @@
+{
+  "fs": 2048000.0,
+  "N": 1024,
+  "mod_olasilik": {
+    "QPSK": 0.4,
+    "BPSK": 0.2,
+    "FM": 0.4
+  },
+  "sps_secenek": [
+    6,
+    8,
+    10,
+    12,
+    16
+  ],
+  "beta": 0.35,
+  "fm_sapma": [
+    0.0,
+    75000.0
+  ],
+  "fm_ses": [
+    1000.0,
+    15000.0
+  ],
+  "merkez_kayma": 20000.0,
+  "snr_awgn": [
+    -5.0,
+    5.0
+  ],
+  "snr_taban": [
+    15.0,
+    35.0
+  ],
+  "olcum_bandi_min": 64000.0,
+  "bozucu_gurultu_ustu_db": 5.0,
+  "nbi_ton": [
+    1,
+    3
+  ],
+  "nbi_sir": [
+    -10.0,
+    10.0
+  ],
+  "darbe_p": [
+    0.001,
+    0.05
+  ],
+  "darbe_uzunluk": [
+    1,
+    4
+  ],
+  "darbe_guc": [
+    3.0,
+    20.0
+  ],
+  "chirp_bant": [
+    200000.0,
+    1600000.0
+  ],
+  "chirp_sir": [
+    -10.0,
+    10.0
+  ],
+  "k_olasilik": {
+    "0": 0.2,
+    "1": 0.35,
+    "2": 0.28,
+    "3": 0.12,
+    "4": 0.05
+  },
+  "arka_plan_olasilik": 0.7,
+  "komsu_fm_sayi": [
+    0,
+    3
+  ],
+  "komsu_fm_guc": [
+    -15.0,
+    3.0
+  ],
+  "ic_ton_sayi": [
+    0,
+    4
+  ],
+  "ic_ton_guc": [
+    -25.0,
+    -5.0
+  ],
+  "bant_boslugu": 50000.0,
+  "frekans_kaymasi": 2000.0,
+  "iq_kazanc_db": 0.5,
+  "iq_faz_derece": 3.0,
+  "dc_oran": [
+    0.0,
+    0.03
+  ],
+  "kenar_baslangic": [
+    0.8,
+    0.9
+  ],
+  "kenar_derinlik_db": [
+    2.0,
+    8.0
+  ],
+  "adc_rms": [
+    0.02,
+    0.3
+  ],
+  "oran": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "surum": "v3",
+  "tohum": 2026,
+  "adet": 100000,
+  "etiketler": [
+    "AWGN",
+    "NBI",
+    "DARBELI",
+    "CHIRP"
+  ]
+}
